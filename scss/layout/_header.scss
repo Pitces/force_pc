@@ -1,0 +1,196 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.header {
+	background-color: $color-bg-main;
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	border-bottom: 1px solid $color-border ;
+	&__container {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		height: 80px;
+		@include mobile {
+			height: 64px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+		}
+	}
+	&__tools {
+		display: flex;
+		align-items: center;
+		gap: 20px;
+		@include tablet {
+			gap: 12px;
+		}
+		@include mobile {
+			gap: 8px;
+		}
+	}
+}
+
+.logo {
+	flex-shrink: 0;
+	&__text {
+        display: inline-block;
+		font-size: 24px;
+		color: $color-accent;
+        transition: text-shadow 0.3s ease;
+        &:hover {
+			text-shadow: 0 0 15px rgba($color-accent, 0.4);
+		}
+		@include mobile {
+			font-size: 20px;
+		}
+	}
+    @include mobile {
+			grid-column: 2;
+            text-align: center;
+	}
+}
+
+.nav {
+	display: flex;
+	gap: 30px;
+
+	&__link {
+		font-size: 13px;
+		color: $color-text-dark;
+		font-weight: 500;
+        transition: text-shadow 0.3s ease;
+		&:hover {
+			color: $color-accent;
+            text-shadow: 0 0 15px rgba($color-accent, 0.4);
+		}
+	}
+	&__mobile-tools{
+		display: none;
+	}
+}
+.btn-icon{
+    img{
+        transition: filter 0.3s ease;
+		&:hover {
+			filter: drop-shadow(0 0 15px white);
+		}
+    }
+}
+
+.burger {
+    display: none;
+    align-items: flex-end;
+    grid-column: 3;
+    flex-direction: column;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 102;
+    padding: 5px;
+
+    @include tablet {
+        display: flex;
+        margin-right: 15px;
+    }
+
+    span {
+        width: 24px;
+        height: 2px;
+        background: $color-text-main;
+        transition: 0.3s;
+    }
+
+    &.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    &.active span:nth-child(2) { opacity: 0; }
+    &.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+}
+@include tablet{
+
+    .header__tools {
+        display: none; 
+        position: fixed;
+        top: 80px;
+        left: 20px;
+        right: 20px;
+        z-index: 101;        
+        grid-template-columns: 1fr auto auto auto;
+        align-items: center;
+        gap: 15px;
+    }
+
+    body.no-scroll .header__tools {
+        display: grid;
+		padding-top: 20px;
+    }
+
+    .header__search {
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        .search__input {
+            display: block;
+            width: 100%;
+        }
+    }
+}
+@include mobile {
+    .nav {
+        display: none;
+        position: fixed;
+        top: 64px;
+        left: 0;
+        width: 100%;
+        height: calc(100vh - 64px);
+        background-color: rgba(13, 21, 21, 0.95);
+        backdrop-filter: blur(15px);
+        z-index: 100;
+        padding: 120px 20px 40px;
+        
+        &.active {
+            display: block;
+        }
+
+        &__link {
+            display: block;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 700;
+            color: $color-text-main;
+            margin-bottom: 25px;
+        }
+    }
+    .header__tools {
+        display: none; 
+        position: fixed;
+        top: 80px;
+        left: 20px;
+        right: 20px;
+        z-index: 101;
+        grid-template-columns: 1fr auto auto auto;
+        align-items: center;
+        gap: 15px;
+    }
+
+    body.no-scroll .header__tools {
+        display: grid;
+    }
+
+    .header__search {
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        .search__input {
+            display: block;
+            width: 100%;
+        }
+    }
+}

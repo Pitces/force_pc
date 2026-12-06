@@ -1,0 +1,33 @@
+@use '../abstracts/variables' as *;
+
+.badge {
+	display: inline-block;
+	padding: 6px 12px;
+	font-size: 10px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	border-radius: 2px;
+	
+	&--primary {
+		background-color: $color-accent;
+		color: $color-accent-dark;
+	}
+	&--warning {
+		background-color: #FED639;
+		color: #715D00;
+	}
+	&--muted {
+		background-color: $color-border;
+		color: $color-text-main;
+	}
+	//ДЛЯ ГАЛЕРЕИ
+	&--primarycolor {
+		color: $color-accent;
+		background-color: #00687079;
+	}
+	&--gold {
+		color: #FED639;
+		background-color: #715c004c;
+	}
+}

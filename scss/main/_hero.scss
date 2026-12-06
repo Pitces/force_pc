@@ -1,0 +1,101 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+	padding-top: 100px;
+	padding-bottom: 100px;
+	@include mobile{
+		padding: 20px 0 20px 0;
+	}
+
+	&__container {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 60px;
+		align-items: center;
+
+		@include tablet {
+			grid-template-columns: 1fr;
+			gap: 40px;
+		}
+	}
+
+	&__badge {
+		margin-bottom: 24px;
+		border: 1px solid $color-accent;
+		background-color: transparent;
+		color: $color-accent;
+	}
+
+	&__title {
+		font-size: 84px;
+		font-weight: 900;
+		line-height: 1;
+		margin-bottom: 30px;
+		@include tablet {
+		font-size: 56px;
+		line-height: 1.1;
+		margin-bottom: 20px;
+		// Для мобильных (до 768px) сильно уменьшаем
+		}	
+		@include mobile {
+			font-size: 26px; // или 36px, если хотите покрупнее
+			line-height: 1.2; // Чуть больше, чтобы строки не слипались
+			margin-bottom: 15px;
+		}
+	}
+
+	&__desc {
+		color: $color-text-dark;
+		font-size: 15px;
+		max-width: 550px;
+		margin: 0 0 40px 40px;
+        line-height: 1.8;
+		@include mobile {
+			margin: 0 0 20px 0;
+		}
+	}
+
+	&__actions {
+		display: flex;
+		gap: 20px;
+
+		@include mobile {
+			flex-direction: column;
+		}
+	}
+
+	&__image-wrap {
+		position: relative;
+		border: 1px solid $color-border;
+		border-radius: 4px;
+	}
+
+	&__image {
+		width: 100%;
+		height: auto;
+		border-radius: 2px;
+	}
+
+	&__tech-badge {
+		position: absolute;
+		bottom: -10px;
+		left: -20px;
+		background-color: $color-bg-card;
+		padding: 15px 20px;
+		border: 1px solid $color-accent;
+		box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+
+		@include mobile {
+			left: 20px;
+			bottom: 20px;
+		}
+	}
+
+	&__tech-text {
+		font-size: 10px;
+		color: $color-accent;
+		line-height: 1.6;
+		text-transform: uppercase;
+	}
+}

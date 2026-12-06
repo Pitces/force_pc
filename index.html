@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FORGE_PC</title>
+	<link rel="stylesheet" href="css/main.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+	<!-- ================= HEADER ================= -->
+	<header class="header">
+		<div class="container header__container">
+			<a href="#" class="logo header__logo">
+				<span class="logo__text">FORGE_PC</span>
+			</a>
+			<nav class="nav header__nav">
+				<a href="error404.html" class="nav__link">Системы</a>
+				<a href="components.html" class="nav__link">Компоненты</a>
+				<a href="services.html" class="nav__link">Услуги</a>
+				<a href="gallery.html" class="nav__link">Галерея</a>
+			</nav>
+			<button class="burger" id="burger-btn" aria-label="Открыть меню">
+				<span></span><span></span><span></span>
+			</button>
+
+			<div class="header__tools">
+				<form class="search header__search" action="error404.html">
+					<button class="search__btn" aria-label="Поиск">
+						<img src="images/icon/icon_search.svg" alt="Поиск">
+					</button>
+					<input type="text" class="search__input" placeholder="Поиск...">
+				</form>
+				
+				<a href="error404.html" class="btn-icon header__acc" aria-label="Аккаунт">
+					<img src="images/icon/icon_acc.svg" alt="Личный кабинет">
+				</a>
+				<a href="error404.html" class="btn-icon header__cart" aria-label="Корзина">
+					<img src="images/icon/icon_cart.svg" alt="Корзина">
+				</a>
+
+				<a href="error404.html" class="btn btn--primary header__build-btn">BUILD</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<!-- ================= HERO ================= -->
+		<section class="hero section">
+			<div class="container hero__container">
+				<div class="hero__content">
+					<div class="badge hero__badge">Компоненты следующего поколения</div>
+					<h1 class="hero__title">СОЗДАНО<br>ДЛЯ<br>ЭКСТРИМАЛЬНЫХ<br>ЗАДАЧ</h1>
+					<p class="hero__desc">Пересечение высокопроизводительного оборудования и архитектурного проектирования. Изготовленное по индивидуальному заказу, охлаждение с фазовым переходом и хирургическая точность каждой трассы кабеля.</p>
+					<div class="hero__actions">
+						<button class="btn btn--primary">УЗНАТЬ О СИСТЕМАХ ➜</button>
+						<button class="btn btn--outline">ПОСМОТРЕТЬ ГАЛЕРЕЮ МАСТЕРОВ</button>
+					</div>
+				</div>
+				<div class="hero__image-wrap">
+					<img src="images/pictures/hero_pc.png" alt="Кастомный ПК" class="hero__image">
+					<div class="hero__tech-badge">
+						<span class="hero__tech-text">CORE_TEMP: 24°C<br>FLUID_FLOW: ОПТИМАЛЬНЫЙ</span>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= CATALOG ================= -->
+		<section class="catalog section">
+			<div class="container">
+				<div class="section-header catalog__header">
+					<div class="section-header__left">
+						<span class="section-header__subtitle">КАТАЛОГ КОМПЬЮТЕРОВ</span>
+						<h2 class="section-header__title">ФЛАГМАНСКИЕ СИСТЕМЫ</h2>
+					</div>
+					<p class="section-header__desc">Предварительно настроено нашими ведущими инженерами</p>
+				</div>
+
+				<div class="catalog__grid">
+					<!-- Card 1 -->
+					<article class="product-card">
+						<div class="product-card__image-wrap">
+							<img src="images/pictures/apex.png" alt="APEX" class="product-card__image">
+							<div class="badge badge--primary product-card__badge">МАКСИМАЛЬНАЯ ПРОИЗВОДИТЕЛЬНОСТЬ</div>
+						</div>
+						<div class="product-card__content">
+							<h3 class="product-card__title">APEX</h3>
+							<p class="product-card__desc">Рабочая станция для проектирования в САПР, работы с высококачественным медиа-контентом, фотореалистичного рендеринга, монтажа видео в 4K и интерактивной графики.</p>
+							
+							<div class="product-card__specs">
+								<div class="specs-row"><span>ПРОЦЕССОР</span><span>i9-14900KS</span></div>
+								<div class="specs-row"><span>ГРАФИЧЕСКИЙ ПРОЦЕССОР</span><span>RTX 4090 24 ГБ</span></div>
+								<div class="specs-row"><span>ПАМЯТЬ</span><span>64 ГБ памяти DDR5, 7200 МГц</span></div>
+							</div>
+						</div>
+						<div class="product-card__footer">
+							<span class="product-card__price">5499 долларов США</span>
+							<button class="btn btn--small btn--primary">В КОРЗИНУ</button>
+						</div>
+					</article>
+
+					<!-- Card 2 -->
+					<article class="product-card">
+						<div class="product-card__image-wrap">
+							<img src="images/pictures/nice_price.jpg" alt="ZENITH" class="product-card__image">
+							<div class="badge badge--warning product-card__badge">ЛУЧШАЯ ЦЕНА</div>
+						</div>
+						<div class="product-card__content">
+							<h3 class="product-card__title">ZENITH</h3>
+							<p class="product-card__desc">Сбалансированное совершенство. Компьютер в уникальном исполнении с кастомной СВО для пиковой мощности.</p>
+							
+							<div class="product-card__specs">
+								<div class="specs-row"><span>ПРОЦЕССОР</span><span>RYZEN 9 7950X3D</span></div>
+								<div class="specs-row"><span>ГРАФИЧЕСКИЙ ПРОЦЕССОР</span><span>RTX 4080 SUPER</span></div>
+								<div class="specs-row"><span>ПАМЯТЬ</span><span>32 ГБ памяти DDR5, 6000 МГц</span></div>
+							</div>
+						</div>
+						<div class="product-card__footer">
+							<span class="product-card__price">3299 долларов США</span>
+							<button class="btn btn--small btn--primary">В КОРЗИНУ</button>
+						</div>
+					</article>
+
+					<!-- Card 3 -->
+					<article class="product-card">
+						<div class="product-card__image-wrap">
+							<img src="images/pictures/stels.png" alt="VERTEX" class="product-card__image">
+							<div class="badge badge--muted product-card__badge">СТЕЛС ИЗДАНИЕ</div>
+						</div>
+						<div class="product-card__content">
+							<h3 class="product-card__title">VERTEX</h3>
+							<p class="product-card__desc">Компактный, бесшумный. Создан в стиле минимализма, не уступая в технических характеристиках.</p>
+							
+							<div class="product-card__specs">
+								<div class="specs-row"><span>ПРОЦЕССОР</span><span>i7-14700K</span></div>
+								<div class="specs-row"><span>ГРАФИЧЕСКИЙ ПРОЦЕССОР</span><span>RTX 4070 Ti SUPER</span></div>
+								<div class="specs-row"><span>ПАМЯТЬ</span><span>32 ГБ памяти DDR5, 6400 МГц</span></div>
+							</div>
+						</div>
+						<div class="product-card__footer">
+							<span class="product-card__price">2499 долларов США</span>
+							<button class="btn btn--small btn--primary">В КОРЗИНУ</button>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= MANUFACTURING ================= -->
+		<section class="manufacturing section">
+			<div class="container manufacturing__container">
+				<div class="manufacturing__content">
+					<div class="section-header">
+						<span class="section-header__subtitle">ПРОТОКОЛ МАСТЕРСТВА</span>
+						<h2 class="section-title">ТОЧНОЕ<br>ПРОИЗВОДСТВО</h2>
+					</div>
+					<p class="manufacturing__desc">Каждый компьютер FORGE_PC начинается с цельного блока авиационного алюминия. Благодаря интенсивным процессам фрезерования на станке с ЧПУ мы достигаем допусков менее 0.05 мм, обеспечивая структурную жесткость и термическую эффективность, с которой стандартные штампованные стальные корпуса просто не могут сравниться.</p>
+					
+					<div class="manufacturing__features">
+						<div class="feature-box">
+							<span class="feature-box__icon">
+								<img src="images/icon/icon_mehhand.svg" alt="Фрезерование на станке с ЧПУ">
+							</span>
+							<h3 class="feature-box__title">ФРЕЗЕРОВАННЫЙ С ЧПУ</h3>
+							<p class="feature-box__desc">Монолитные конструкции, вырезанные с промышленной роботизированной точностью.</p>
+						</div>
+						<div class="feature-box">
+							<span class="feature-box__icon">
+								<img src="images/icon/compass.svg" alt="Тепловая матрица">
+							</span>
+							<h3 class="feature-box__title">ТЕПЛОВАЯ МАТРИЦА</h3>
+							<p class="feature-box__desc">Оптимизированные каналы воздушного потока интегрированы непосредственно в металлический каркас.</p>
+						</div>
+					</div>
+					
+					<a href="#" class="manufacturing__link">УЗНАЙТЕ О НАШИХ МАТЕРИАЛАХ ➜</a>
+				</div>
+				<div class="manufacturing__image-wrap">
+					<img src="images/pictures/machine.webp" alt="ЧПУ Станок" class="manufacturing__image">
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= TECH SPECS ================= -->
+		<section class="tech-specs section">
+			<div class="container">
+				<div class="tech-specs__header">
+					<h2 class="tech-specs__title">ТЕХНИЧЕСКОЕ ПРЕВОСХОДСТВО</h2>
+					<p class="tech-specs__subtitle">Показатели, которые отделяют нас от рынка потребительского уровня.</p>
+				</div>
+
+				<div class="tech-specs__grid">
+					<div class="tech-specs__main-image">
+						<img src="images/pictures/tech_pc.jpg" alt="Сборка">
+						<div class="tech-specs__overlay">
+							<h3 class="tech-specs__overlay-title">ХИРУРГИЧЕСКАЯ ТОЧНОСТЬ</h3>
+							<p class="tech-specs__overlay-desc">Каждый провод измеряется, режется и закрепляется вручную.. Мы используем специальные фиксаторы, напечатанные на 3D-принтере, чтобы гарантировать, что прокладка кабеля является
+такой же частью эстетики, как и само оборудование.</p>
+						</div>
+					</div>
+					
+					<div class="tech-specs__stats">
+						<div class="stat-box stat-box--wide">
+							<span class="stat-box__icon">
+								<img src="images/icon/ice.svg" alt="Охлаждение с фазовым изменением">
+							</span>
+							<p class="stat-box__text">ОХЛАЖДЕНИЕ С ФАЗОВЫМ ИЗМЕНЕНИЕМ<br><span>Доступно решение для максимального охлаждения, помощь в разгоне и тяжелых задач рендеринга рабочих нагрузок.</span></p>
+						</div>
+						<div class="stat-box">
+							<span class="stat-box__value">99.8%</span>
+							<span class="stat-box__label">ТЕРМОСТАБИЛЬНОСТЬ</span>
+						</div>
+						<div class="stat-box">
+							<span class="stat-box__value">0.05 MM</span>
+							<span class="stat-box__label">ТОЧНОСТЬ ДОПУСКА ММ</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- ================= FOOTER ================= -->
+	<footer class="footer">
+		<div class="container footer__container">
+			<div class="footer__brand">
+				<a href="#" class="logo footer__logo"><span class="logo__text">FORGE_PC</span></a>
+				<span class="footer__tagline">/ CORE_HQ</span>
+				<p class="footer__desc">Разработка высокоточных вычислительных машин следующего поколения.</p>
+				<p class="footer__copy">© 2026 FORGE_PC. Создано для совершенства.</p>
+			</div>
+
+			<div class="footer__nav">
+				<div class="footer__col">
+					<span class="footer__col-title">КАТАЛОГ</span>
+					<a href="#" class="footer__link">Системы</a>
+					<a href="#" class="footer__link">Конфигуратор</a>
+					<a href="#" class="footer__link">Материалы</a>
+					<a href="#" class="footer__link">Термальные технологии</a>
+				</div>
+				<div class="footer__col">
+					<span class="footer__col-title">ПОДДЕРЖКА</span>
+					<a href="#" class="footer__link">Гарантийная политика</a>
+					<a href="#" class="footer__link">Техническая поддержка</a>
+					<a href="#" class="footer__link">Связь с отделом продаж</a>
+					<a href="#" class="footer__link">Политика конфиденциальности</a>
+				</div>
+			</div>
+
+			<div class="footer__newsletter">
+				<span class="footer__col-title">ПРИСОЕДИНЯЙТЕСЬ К ГРУППЕ</span>
+				<p class="footer__news-desc">Получайте обновления разработки и материальные выпуски.</p>
+				<form class="newsletter-form" action="#">
+					<input type="text" class="newsletter-form__input" placeholder="COMM_IDENT">
+					<button class="btn btn--primary newsletter-form__btn" aria-label="Подписаться">
+						<img src="images/icon/send.svg" alt="Отправить">
+					</button>
+				</form>
+			</div>
+			<p class="footer__copy footer__copy--mobile">© 2026 FORGE_PC. Создано для совершенства.</p>
+		</div>
+	</footer>
+	<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="JS/Script.js"></script>
+</body>
+</html>

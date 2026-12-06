@@ -1,0 +1,112 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.error-page {
+	min-height: calc(100vh - 80px - 400px); 
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 60px 0;
+	text-align: center;
+
+	@include mobile {
+		min-height: calc(100vh - 64px - 500px);
+		padding: 40px 0;
+	}
+
+	&__container {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 40px;
+		@include mobile {
+			gap: 20px;
+		}
+	}
+
+	&__code {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 10px;
+		font-size: 160px;
+		font-weight: 900;
+		line-height: 1;
+		color: $color-text-main;
+		text-shadow: 0 0 30px rgba($color-accent, 0.2);
+
+		@include tablet {
+			font-size: 120px;
+		}
+
+		@include mobile {
+			font-size: 80px;
+			gap: 5px;
+		}
+	}
+
+	&__digit {
+		position: relative;
+		
+		&--glitch {
+			color: $color-accent;
+			text-shadow: 0 0 20px rgba($color-accent, 0.6);			
+		}
+	}
+
+	&__content {
+		max-width: 600px;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 20px;
+		@include mobile {
+			gap: 15px;
+		}
+	}
+
+	&__badge {
+		margin-bottom: 10px;
+	}
+
+	&__title {
+		font-size: 42px;
+		font-weight: 900;
+		text-transform: uppercase;
+		letter-spacing: 0.02em;
+
+		@include tablet {
+			font-size: 32px;
+		}
+
+		@include mobile {
+			font-size: 24px;
+		}
+	}
+
+	&__desc {
+		font-size: 14px;
+		color: $color-text-muted;
+		line-height: 1.6;
+		
+		@include mobile {
+			font-size: 12px;
+		}
+	}
+
+	&__actions {
+		display: flex;
+		gap: 15px;
+		margin-top: 20px;
+
+		@include mobile {
+			flex-direction: column;
+			width: 100%;
+			gap: 10px;
+
+			.btn {
+				width: 100%;
+			}
+		}
+	}
+}

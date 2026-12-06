@@ -1,0 +1,26 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.components-hero {
+	padding-top: 60px;
+	padding-bottom: 40px;
+
+	&__title {
+		font-size: 48px;
+		font-weight: 700;
+		color: $color-text-main;
+		margin-bottom: 20px;
+		text-transform: uppercase;
+
+		@include mobile {
+			font-size: 36px;
+		}
+	}
+
+	&__desc {
+		max-width: 620px;
+		color: $color-text-muted;
+		font-size: 15px;
+		line-height: 1.6;
+	}
+}

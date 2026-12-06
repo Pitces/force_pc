@@ -1,0 +1,50 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+
+.service-features{
+    &__main-title{
+        margin-bottom: 40px;
+        @include mobile{
+            text-align: center;
+        }
+    }
+    &__grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 20px;
+        @include tablet {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        @include mobile {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding-bottom: 20px;
+        }
+    }
+
+    .feature-card{
+        padding: 40px;
+        padding-right: 60px;
+        border: 1px solid $color-border;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        transition: transform 0.3s ease, border-color 0.3s ease;
+        &:hover{
+            border-color: $color-accent;
+            transform: translateY(-5px);
+        }
+        
+        &__desc{
+            color: $color-text-muted;
+            line-height: 1.5;
+        }
+        @include mobile{
+		flex: 0 0 100%;
+		scroll-snap-align: center; 
+	    }
+    }
+}

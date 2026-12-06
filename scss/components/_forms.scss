@@ -1,0 +1,72 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.search {
+	display: flex;
+	align-items: center;
+	background-color: $color-bg-card;
+	padding: 8px 12px;
+	border-radius: 3px;
+	border: 1px solid transparent;
+	transition: border-color 0.3s;
+
+	&:focus-within {
+		border-color: $color-border;
+	}
+	
+	&__btn {
+		background: transparent;
+		border: none;
+		color: $color-text-muted;
+		cursor: pointer;
+		display: flex;
+		align-items: center;
+		margin-right: 8px;
+	}
+	
+	&__input {
+		background: transparent;
+		border: none;
+		color: $color-text-main;
+		font-size: 13px;
+		outline: none;
+		width: 120px;
+
+		&::placeholder {
+			color: $color-text-muted;
+		}
+
+		@include tablet {
+			display: none;
+		}
+	}
+
+	@include tablet {
+		padding: 8px;
+	}
+}
+
+.newsletter-form {
+	display: flex;
+	
+	&__input {
+		background-color: $color-bg-card;
+		border: 1px solid $color-border;
+		border-right: none;
+		padding: 10px 15px;
+		color: $color-text-main;
+		font-size: 12px;
+		outline: none;
+		width: 100%;
+
+		&::placeholder {
+			color: $color-text-muted;
+			text-transform: uppercase;
+		}
+	}
+
+	&__btn {
+		padding: 0 20px;
+		border-radius: 0;
+	}
+}

@@ -1,0 +1,42 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+// ==========================================
+// КОМПОНЕНТ: КРУГ РЕЙТИНГА
+// ==========================================
+.rating-circle {
+	width: 240px;
+	height: 240px;
+	border-radius: 50%;
+	border: 1px solid rgba($color-accent, 0.3);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 0 50px rgba($color-accent, 0.1);
+	background: rgba($color-bg-main, 0.5);
+
+	&__value {
+		font-size: 48px;
+		font-weight: 700;
+		color: $color-accent;
+		line-height: 1;
+		margin-bottom: 6px;
+	}
+
+	&__label {
+		font-size: 10px;
+		text-transform: uppercase;
+		letter-spacing: 1.5px;
+		color: $color-text-muted;
+		text-align: center;
+		max-width: 150px;
+		margin-bottom: 10px;
+	}
+
+	&__stars {
+		color: $color-accent;
+		font-size: 18px;
+		letter-spacing: 3px;
+	}
+}

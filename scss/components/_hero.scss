@@ -1,0 +1,55 @@
+.hero {
+	&__container {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		align-items: center;
+		gap: 40px;
+
+		@include tablet {
+			grid-template-columns: 1fr;
+			text-align: center;
+		}
+
+		@include mobile {
+			display: flex;
+			flex-direction: column; // ДОБАВЛЕНО: в колонку
+			gap: 20px;
+		}
+	}
+
+	&__content {
+		@include mobile {
+			order: 2; // ДОБАВЛЕНО: текст ниже
+		}
+	}
+
+	&__image-wrap {
+		@include mobile {
+			order: 1; // ДОБАВЛЕНО: картинка выше (или можно скрыть display: none, если она мешает)
+		}
+	}
+
+	&__title {
+		font-size: 64px;
+		@include tablet { font-size: 48px; }
+		@include mobile { font-size: 32px; }
+	}
+
+	&__actions {
+		display: flex;
+		gap: 15px;
+
+		@include tablet {
+			justify-content: center;
+		}
+
+		@include mobile {
+			flex-direction: column; // Кнопки в столбик
+			width: 100%;
+
+			.btn {
+				width: 100%;
+			}
+		}
+	}
+}

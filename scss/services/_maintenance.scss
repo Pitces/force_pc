@@ -1,0 +1,161 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.maintenance-section {
+  background-color: $color-bg-alt;
+  padding: 120px 0;
+  position: relative;
+  overflow: hidden;
+  @include mobile{
+    padding: 0;
+  }
+
+  &--bg_img{
+    width: 350px;
+    position: absolute;
+    opacity: 0.15;
+    right: -20px;
+    top: -80px;
+    @include mobile{
+      right: -140px;
+    }
+  }
+
+  &__container {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    @include mobile{
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__image-wrap {
+    position: relative;
+    padding: 20px 0;
+    img{
+        border: 1px solid $color-border;
+        border-radius: 10px;
+    }
+    @include mobile{
+      display: none;
+    }
+  }
+
+  &__content {
+    flex: 1;
+    max-width: 700px;
+    @include mobile{
+      padding: 60px 0 20px 0;
+    }
+  }
+
+  &__desc {
+    color: $color-text-muted;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    @include mobile{
+      text-align: center;
+    }
+  }
+}
+
+.section-title {
+  line-height: 1.2;
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+  @include mobile{
+    text-align: center;
+    font-size: 30px;
+  }
+}
+
+.floating-badge {
+  position: absolute;
+  bottom: 0px;
+  right: -25px;
+  background-color: rgba(20, 20, 20, 0.3);
+  backdrop-filter: blur(12px);
+  border: 1px solid $color-accent;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  max-width: 420px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 2;
+
+  &__icon {
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  &__title {
+    margin-bottom: 6px;
+  }
+
+  &__desc {
+    color: $color-text-muted;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+}
+
+.info-list {
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 28px;
+  @include mobile{
+    justify-content: center;
+  }
+  &__item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    @include mobile{
+      align-items:normal;
+    }
+  }
+
+  &__icon {
+    background-color: $color-accent-dark;
+    opacity: 0.6;
+    border-radius: 10px;
+    flex-shrink: 0;
+    padding: 15px 10px;
+    display: flex;
+    align-items: center;
+    img{
+      @include mobile{
+        width: 5vw;
+      }
+    }
+    
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    strong {
+        font-weight: 300;
+        @include mobile{
+          font-weight: 600;
+        }
+    }
+
+     p{
+      color: $color-text-muted;
+      font-size: 13px;
+      line-height: 1.5;
+      max-width: 400px;
+      @include mobile{
+        font-size: 16px;
+      }
+    }
+  }
+}

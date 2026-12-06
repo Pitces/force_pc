@@ -1,0 +1,56 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.service-hero{
+    @include mobile{
+        background-image: linear-gradient(rgba(0, 0, 0, 0.741)), url('../images/pictures/servicesBanner.png');
+        background-size: cover;
+        padding: 10px 0;
+    }
+    &__container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        align-items: center;
+        @include mobile{
+            grid-template-columns: 1fr;
+        }
+    }
+    &__content{
+       display: flex;
+       flex-direction: column;
+       justify-content: space-between;
+       height: 100%;
+       padding: 10%;
+       @include mobile{
+        padding: 0;
+        gap: 30px;
+        align-items: center;
+       }
+    }
+    .section-header__subtitle{
+        color: $color-accent;
+        @include mobile{
+            text-align: center;
+        }
+    }
+    &__desc{
+        color: $color-text-muted;
+        line-height: 2;
+        max-width: 500px;
+        font-size: 16px;
+    }
+    &__actions{
+        display: flex;
+        gap: 20px;
+    }
+    &__image-wrap{
+        img{
+            border: 1px solid $color-border;
+            border-radius: 10px;
+        }
+        @include mobile{
+            display: none;
+        }
+    }
+}

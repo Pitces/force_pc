@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FORGE_PC — Галерея</title>
+	<link rel="stylesheet" href="css/gallery.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+	<!-- ================= HEADER ================= -->
+	<header class="header">
+		<div class="container header__container">
+			<a href="#" class="logo header__logo">
+				<span class="logo__text">FORGE_PC</span>
+			</a>
+			<nav class="nav header__nav">
+				<a href="error404.html" class="nav__link">Системы</a>
+				<a href="components.html" class="nav__link">Компоненты</a>
+				<a href="services.html" class="nav__link">Услуги</a>
+				<a href="gallery.html" class="nav__link">Галерея</a>
+			</nav>
+			<button class="burger" id="burger-btn" aria-label="Открыть меню">
+				<span></span><span></span><span></span>
+			</button>
+
+			<div class="header__tools">
+				<form class="search header__search" action="error404.html">
+					<button class="search__btn" aria-label="Поиск">
+						<img src="images/icon/icon_search.svg" alt="Поиск">
+					</button>
+					<input type="text" class="search__input" placeholder="Поиск...">
+				</form>
+				
+				<a href="error404.html" class="btn-icon header__acc" aria-label="Аккаунт">
+					<img src="images/icon/icon_acc.svg" alt="Личный кабинет">
+				</a>
+				<a href="error404.html" class="btn-icon header__cart" aria-label="Корзина">
+					<img src="images/icon/icon_cart.svg" alt="Корзина">
+				</a>
+
+				<a href="error404.html" class="btn btn--primary header__build-btn">BUILD</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<!-- ================= GALLERY HERO ================= -->
+		<section class="gallery-hero section">
+			<div class="container">
+				<h1 class="gallery-hero__title">Галерея</h1>
+				<p class="gallery-hero__desc">
+					Кураторский архив шедевров исполнительского мастерства. Каждая машина здесь представляет собой вершину индивидуального проектирования, управления температурным режимом и эстетической дисциплины.
+				</p>
+			</div>
+		</section>
+
+		<!-- ================= GALLERY GRID ================= -->
+		<section class="gallery section">
+			<div class="container">
+				<div class="gallery__grid">
+					
+					<!-- Card 1: Midnight -->
+					<a href="#" class="gallery-card gallery-card--tall-left">
+						<img src="images/pictures/midnight.webp" alt="Midnight" class="gallery-card__img">
+						<div class="gallery-card__overlay">
+							<span class="badge badge--primarycolor gallery-card__badge">STEALTH</span>
+							<h3 class="gallery-card__title">Midnight</h3>
+						</div>
+					</a>
+
+					<!-- Card 2: Лазурный скат -->
+					<a href="#" class="gallery-card gallery-card--wide-top">
+						<img src="images/pictures/skate.png" alt="Лазурный скат" class="gallery-card__img">
+						<div class="gallery-card__overlay">
+							<span class="badge badge--gold gallery-card__badge">ПОЛЬЗОВАТЕЛЬСКАЯ СБОРКА</span>
+							<h3 class="gallery-card__title">Лазурный скат</h3>
+						</div>
+					</a>
+
+					<!-- Card 3: Неоновая перегрузка -->
+					<a href="#" class="gallery-card gallery-card--small-middle">
+						<img src="images/pictures/neon.webp" alt="Неоновая перегрузка" class="gallery-card__img">
+						<div class="gallery-card__overlay">
+							<span class="badge badge--primarycolor gallery-card__badge">ЭНТУЗИАСТ RGB</span>
+							<h3 class="gallery-card__title">Неоновая перегрузка</h3>
+						</div>
+					</a>
+
+					<!-- Card 4: Атом -->
+					<a href="#" class="gallery-card gallery-card--tall-right">
+						<img src="images/pictures/atom.png" alt="Атом" class="gallery-card__img">
+						<div class="gallery-card__overlay">
+							<span class="badge badge--muted gallery-card__badge">МАЛЫЙ ФОРМ-ФАКТОР</span>
+							<h3 class="gallery-card__title">Атом</h3>
+						</div>
+					</a>
+
+					<!-- Card 5: Ice Elite -->
+					<a href="#" class="gallery-card gallery-card--small-bottom">
+						<img src="images/pictures/ice_elite.png" alt="Ice Elite" class="gallery-card__img">
+						<div class="gallery-card__overlay">
+							<span class="badge badge--muted gallery-card__badge">ЧИСТО БЕЛЫЙ</span>
+							<h3 class="gallery-card__title">Ice Elite</h3>
+						</div>
+					</a>
+
+				</div>
+			</div>
+		</section>
+
+		<!-- ================= CTA SECTION ================= -->
+		<section class="cta section">
+			<div class="container cta__container">
+				<div class="cta__content">
+					<h2 class="cta__title">ВДОХНОВЛЕНЫ ЭТИМИ<br>СБОРКАМИ?</h2>
+					<p class="cta__desc">
+						Начните свое собственное путешествие. Наш конфигуратор гарантирует, что каждый выбранный вами компонент, совместим, оптимизирован и готов к высокопроизводительной работе.
+					</p>
+					<div class="cta__actions">
+						<button class="btn btn--primary">ЗАПУСК КОНФИГУРАТОРА</button>
+						<button class="btn btn--outline">ПОГОВОРИТЕ С ИНЖЕНЕРОМ</button>
+					</div>
+				</div>
+
+				<div class="cta__rating">
+					<div class="rating-circle">
+						<span class="rating-circle__value">4.9/5</span>
+						<span class="rating-circle__label">РЕЙТИНГ КОНФИГУРАТОРА</span>
+						<div class="rating-circle__stars">★★★★★</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- ================= FOOTER ================= -->
+	<footer class="footer">
+		<div class="container footer__container">
+			<div class="footer__brand">
+				<a href="#" class="logo footer__logo"><span class="logo__text">FORGE_PC</span></a>
+				<span class="footer__tagline">/ CORE_HQ</span>
+				<p class="footer__desc">Разработка высокоточных вычислительных машин следующего поколения.</p>
+				<p class="footer__copy">© 2026 FORGE_PC. Создано для совершенства.</p>
+			</div>
+
+			<div class="footer__nav">
+				<div class="footer__col">
+					<span class="footer__col-title">КАТАЛОГ</span>
+					<a href="#" class="footer__link">Системы</a>
+					<a href="#" class="footer__link">Конфигуратор</a>
+					<a href="#" class="footer__link">Материалы</a>
+					<a href="#" class="footer__link">Термальные технологии</a>
+				</div>
+				<div class="footer__col">
+					<span class="footer__col-title">ПОДДЕРЖКА</span>
+					<a href="#" class="footer__link">Гарантийная политика</a>
+					<a href="#" class="footer__link">Техническая поддержка</a>
+					<a href="#" class="footer__link">Связь с отделом продаж</a>
+					<a href="#" class="footer__link">Политика конфиденциальности</a>
+				</div>
+			</div>
+
+			<div class="footer__newsletter">
+				<span class="footer__col-title">ПРИСОЕДИНЯЙТЕСЬ К ГРУППЕ</span>
+				<p class="footer__news-desc">Получайте обновления разработки и материальные выпуски.</p>
+				<form class="newsletter-form" action="#">
+					<input type="text" class="newsletter-form__input" placeholder="COMM_IDENT">
+					<button class="btn btn--primary newsletter-form__btn" aria-label="Подписаться">
+						<img src="images/icon/send.svg" alt="Отправить">
+					</button>
+				</form>
+			</div>
+			<p class="footer__copy footer__copy--mobile">© 2026 FORGE_PC. Создано для совершенства.</p>
+		</div>
+	</footer>
+<script src="JS/Script.js"></script>
+</body>
+</html>

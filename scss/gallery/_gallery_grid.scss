@@ -1,0 +1,137 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.gallery {
+	padding-bottom: 100px;
+	padding-top: 0;
+
+	&__grid {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		grid-template-rows: repeat(3, 400px);
+		gap: 20px;
+
+		@include tablet {
+			grid-template-columns: repeat(2, 1fr);
+			grid-template-rows: auto;
+		}
+
+		@include mobile {
+			display: grid;
+			grid-template-columns: 1fr;
+			gap: 16px;
+		}
+	}
+}
+
+.gallery-card {
+	position: relative;
+	display: block;
+	border-radius: 16px;
+	overflow: hidden;
+	background-color: $color-bg-card;
+	text-decoration: none;
+	color: inherit;
+
+	&__img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		filter: brightness(0.5);
+		transition: transform 0.5s ease, filter 0.3s ease;
+	}
+	&:hover{
+		border-color: $color-accent;
+		box-shadow: (0 0 3px $color-accent);
+	}
+
+	&:hover &__img {
+		transform: scale(1.015);
+        filter: brightness(1);
+	}
+	&:hover &__badge{
+		opacity: 1;
+	}
+
+	&__overlay {
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		width: 100%;
+		padding: 24px;
+		background: linear-gradient(to top, rgba($color-bg-main, 0.95) 0%, rgba($color-bg-main, 0) 100%);
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		justify-content: flex-end;
+	}
+
+	&__badge {
+		margin-bottom: 10px;
+		opacity: 0.35;
+		transition: opacity 0.3s ease;
+		@include mobile{
+			font-size: 14px;
+		}
+	}
+
+
+	&__title {
+		font-size: 24px;
+		font-weight: 600;
+		color: $color-text-main;
+		margin: 0;
+		@include mobile{
+			font-size: 36px;
+		}
+	}
+
+	&--tall-left {
+		grid-column: 1 / 2;
+		grid-row: 1 / 3;
+	}
+
+	&--wide-top {
+		grid-column: 2 / 4;
+		grid-row: 1 / 2;
+	}
+
+	&--small-middle {
+		grid-column: 2 / 3;
+		grid-row: 2 / 3;
+	}
+
+	&--tall-right {
+		grid-column: 3 / 4;
+		grid-row: 2 / 4;
+	}
+
+	&--small-bottom {
+		grid-column: 1 / 2;
+		grid-row: 3 / 4;
+	}
+
+	@include tablet {
+		&--tall-left,
+		&--wide-top,
+		&--small-middle,
+		&--tall-right,
+		&--small-bottom {
+			grid-column: auto;
+			grid-row: auto;
+			height: 300px;
+		}
+
+		&--wide-top {
+			grid-column: span 2;
+		}
+	}
+
+	@include mobile {
+		height: 80vw;
+
+		&--wide-top {
+			grid-column: auto;
+		}
+	}
+}

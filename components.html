@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>FORGE_PC — Компоненты</title>
+	<link rel="stylesheet" href="css/components_site.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+	<!-- ================= HEADER ================= -->
+	<header class="header">
+		<div class="container header__container">
+			<a href="#" class="logo header__logo">
+				<span class="logo__text">FORGE_PC</span>
+			</a>
+			<nav class="nav header__nav">
+				<a href="error404.html" class="nav__link">Системы</a>
+				<a href="components.html" class="nav__link">Компоненты</a>
+				<a href="services.html" class="nav__link">Услуги</a>
+				<a href="gallery.html" class="nav__link">Галерея</a>
+			</nav>
+			<button class="burger" id="burger-btn" aria-label="Открыть меню">
+				<span></span><span></span><span></span>
+			</button>
+
+			<div class="header__tools">
+				<form class="search header__search" action="error404.html">
+					<button class="search__btn" aria-label="Поиск">
+						<img src="images/icon/icon_search.svg" alt="Поиск">
+					</button>
+					<input type="text" class="search__input" placeholder="Поиск...">
+				</form>
+				
+				<a href="error404.html" class="btn-icon header__acc" aria-label="Аккаунт">
+					<img src="images/icon/icon_acc.svg" alt="Личный кабинет">
+				</a>
+				<a href="error404.html" class="btn-icon header__cart" aria-label="Корзина">
+					<img src="images/icon/icon_cart.svg" alt="Корзина">
+				</a>
+
+				<a href="error404.html" class="btn btn--primary header__build-btn">BUILD</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<!-- ================= COMPONENTS HERO ================= -->
+		<section class="components-hero section">
+			<div class="container">
+				<h1 class="components-hero__title">Компоненты</h1>
+				<p class="components-hero__desc">
+					Спроектированные компоненты для компьютеров нового поколения.<br>
+					Каждая деталь подобрана с учетом тепловой эффективности и архитектурной гармонии.
+				</p>
+			</div>
+		</section>
+
+		<!-- ================= COMPONENTS GRID ================= -->
+		<section class="components section">
+			<div class="container">
+				<div class="components__grid">
+					
+					<!-- Card 1: Процессоры -->
+					<article class="component-card">
+						<div class="component-card__image-wrap">
+							<img src="images/pictures/cpu.png" alt="Процессоры" class="component-card__img">
+						</div>
+						<div class="component-card__content">
+							<h3 class="component-card__title">Процессоры</h3>
+							<span class="component-card__subtitle">LGA 1700 / AM5</span>
+							<p class="component-card__desc">Многоддерные процессоры titan, разработанные для рендеринга в формате 8K и с экстремальной частотой кадров.</p>
+							<button class="btn btn--outline component-card__btn">посмотреть все ➜</button>
+						</div>
+					</article>
+
+					<!-- Card 2: Видеокарты -->
+					<article class="component-card">
+						<div class="component-card__image-wrap">
+							<img src="images/pictures/gpu.png" alt="Видеокарты" class="component-card__img">
+						</div>
+						<div class="component-card__content">
+							<h3 class="component-card__title">Видеокарты</h3>
+							<span class="component-card__subtitle">RTX / RX Series</span>
+							<p class="component-card__desc">Средства трассировки лучей в реальном времени, управляемой искусственным интеллектом.</p>
+							<button class="btn btn--outline component-card__btn">посмотреть все ➜</button>
+						</div>
+					</article>
+
+					<!-- Card 3: Материнские платы -->
+					<article class="component-card">
+						<div class="component-card__image-wrap">
+							<img src="images/pictures/motherboard.png" alt="Материнские платы" class="component-card__img">
+						</div>
+						<div class="component-card__content">
+							<h3 class="component-card__title">Материнские платы</h3>
+							<span class="component-card__subtitle">Z790 / X670E</span>
+							<p class="component-card__desc">Цифровая магистраль. Надежная конструкция VRM обеспечивает непревзойденную стабильность при разгоне.</p>
+							<button class="btn btn--outline component-card__btn">посмотреть все ➜</button>
+						</div>
+					</article>
+
+					<!-- Card 4: Память -->
+					<article class="component-card">
+						<div class="component-card__image-wrap">
+							<img src="images/pictures/ram.png" alt="Память" class="component-card__img">
+						</div>
+						<div class="component-card__content">
+							<h3 class="component-card__title">Память</h3>
+							<span class="component-card__subtitle">До 8000MT/s</span>
+							<p class="component-card__desc">Модули DDR5 с низкой задержкой, предназначенные для многозадачности.</p>
+							<button class="btn btn--outline component-card__btn">посмотреть все ➜</button>
+						</div>
+					</article>
+
+					<!-- Card 5: Хранилище -->
+					<article class="component-card">
+						<div class="component-card__image-wrap">
+							<img src="images/pictures/storage.png" alt="Хранилище" class="component-card__img">
+						</div>
+						<div class="component-card__content">
+							<h3 class="component-card__title">Хранилище</h3>
+							<span class="component-card__subtitle">NVMe Gen5</span>
+							<p class="component-card__desc">Мгновенная загрузка благодаря пропускной способности PCIe 5.0. Емкостью от 1 ТБ до 8 ТБ.</p>
+							<button class="btn btn--outline component-card__btn">посмотреть все ➜</button>
+						</div>
+					</article>
+
+					<!-- Card 6: Охлаждение -->
+					<article class="component-card">
+						<div class="component-card__image-wrap">
+							<img src="images/pictures/cooling.png" alt="Охлаждение" class="component-card__img">
+						</div>
+						<div class="component-card__content">
+							<h3 class="component-card__title">Охлаждение</h3>
+							<span class="component-card__subtitle">Liquid &amp; Air</span>
+							<p class="component-card__desc">Усовершенствованное управление температурой. Бесшумная работа при самых высоких рабочих нагрузках.</p>
+							<button class="btn btn--outline component-card__btn">посмотреть все ➜</button>
+						</div>
+					</article>
+
+					<!-- Card 7: Корпус -->
+					<article class="component-card">
+						<div class="component-card__image-wrap">
+							<img src="images/pictures/case.png" alt="Корпус" class="component-card__img">
+						</div>
+						<div class="component-card__content">
+							<h3 class="component-card__title">Корпус</h3>
+							<span class="component-card__subtitle">Modular Design</span>
+							<p class="component-card__desc">Оболочка оптимизирована для обеспечения воздушного потока, прокладки кабелей и эстетического превосходства.</p>
+							<button class="btn btn--outline component-card__btn">посмотреть все ➜</button>
+						</div>
+					</article>
+
+					<!-- CTA Card: Подбор комплектующих -->
+					<article class="components-cta">
+						<div class="components-cta__content">
+							<h3 class="components-cta__title">Нужен подбор<br>комплектующих?</h3>
+							<p class="components-cta__desc">Используйте наш конфигуратор, он основан на ИИ, для обеспечения идеальной совместимости и уровня производительности.</p>
+						</div>
+						<div class="components-cta__action">
+							<button class="btn btn--primary components-cta__btn">Конфигуратор</button>
+						</div>
+					</article>
+
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- ================= FOOTER ================= -->
+	<footer class="footer">
+		<div class="container footer__container">
+			<div class="footer__brand">
+				<a href="#" class="logo footer__logo"><span class="logo__text">FORGE_PC</span></a>
+				<span class="footer__tagline">/ CORE_HQ</span>
+				<p class="footer__desc">Разработка высокоточных вычислительных машин следующего поколения.</p>
+				<p class="footer__copy">© 2026 FORGE_PC. Создано для совершенства.</p>
+			</div>
+
+			<div class="footer__nav">
+				<div class="footer__col">
+					<span class="footer__col-title">КАТАЛОГ</span>
+					<a href="#" class="footer__link">Системы</a>
+					<a href="#" class="footer__link">Конфигуратор</a>
+					<a href="#" class="footer__link">Материалы</a>
+					<a href="#" class="footer__link">Термальные технологии</a>
+				</div>
+				<div class="footer__col">
+					<span class="footer__col-title">ПОДДЕРЖКА</span>
+					<a href="#" class="footer__link">Гарантийная политика</a>
+					<a href="#" class="footer__link">Техническая поддержка</a>
+					<a href="#" class="footer__link">Связь с отделом продаж</a>
+					<a href="#" class="footer__link">Политика конфиденциальности</a>
+				</div>
+			</div>
+
+			<div class="footer__newsletter">
+				<span class="footer__col-title">ПРИСОЕДИНЯЙТЕСЬ К ГРУППЕ</span>
+				<p class="footer__news-desc">Получайте обновления разработки и материальные выпуски.</p>
+				<form class="newsletter-form" action="#">
+					<input type="text" class="newsletter-form__input" placeholder="COMM_IDENT">
+					<button class="btn btn--primary newsletter-form__btn" aria-label="Подписаться">
+						<img src="images/icon/send.svg" alt="Отправить">
+					</button>
+				</form>
+			</div>
+			<p class="footer__copy footer__copy--mobile">© 2026 FORGE_PC. Создано для совершенства.</p>
+		</div>
+	</footer>
+<script src="JS/Script.js"></script>
+</body>
+</html>
