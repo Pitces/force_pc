@@ -140,6 +140,7 @@ a {
   font-size: 12px;
   color: #b9cacb;
   font-weight: 900;
+  letter-spacing: 1.2px;
   transition: text-shadow 0.3s ease;
 }
 .nav__link:hover {
