@@ -75,7 +75,7 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 24px;
+  padding: 8px 24px;
   font-size: 12px;
   font-weight: 700;
   text-transform: uppercase;
@@ -508,8 +508,7 @@ a {
   font-size: 32px;
   color: #00f0ff;
   transition: text-shadow 0.3s ease;
-}
-.logo__text:hover {
+}o__text:hover {
   text-shadow: 0 0 15px rgba(0, 240, 255, 0.4);
 }
 @media (max-width: 768px) {
@@ -526,12 +525,12 @@ a {
 
 .nav {
   display: flex;
-  gap: 30px;
+  gap: 32px;
 }
 .nav__link {
-  font-size: 13px;
+  font-size: 12px;
   color: #b9cacb;
-  font-weight: 500;
+  font-weight: 900;
   transition: text-shadow 0.3s ease;
 }
 .nav__link:hover {
