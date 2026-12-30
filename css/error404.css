@@ -616,7 +616,7 @@ a {
 }
 .logo__text {
   display: inline-block;
-  font-size: 24px;
+  font-size: 32px;
   color: #00f0ff;
   transition: text-shadow 0.3s ease;
 }
@@ -857,4 +857,4 @@ a {
   font-size: 12px;
   color: #8fa0a1;
   margin-bottom: 20px;
-}
+}/*# sourceMappingURL=error404.css.map */

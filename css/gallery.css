@@ -505,7 +505,7 @@ a {
 }
 .logo__text {
   display: inline-block;
-  font-size: 24px;
+  font-size: 32px;
   color: #00f0ff;
   transition: text-shadow 0.3s ease;
 }
@@ -978,4 +978,4 @@ a {
   color: #00f0ff;
   font-size: 18px;
   letter-spacing: 3px;
-}
+}/*# sourceMappingURL=gallery.css.map */

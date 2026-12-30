@@ -113,7 +113,7 @@ a {
 }
 .logo__text {
   display: inline-block;
-  font-size: 24px;
+  font-size: 32px;
   color: #00f0ff;
   transition: text-shadow 0.3s ease;
 }
@@ -1069,4 +1069,4 @@ a {
 .toast--error {
   background-color: #e53935;
   color: #ffffff;
-}
+}/*# sourceMappingURL=services.css.map */
