@@ -1,0 +1,89 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.footer {
+	border-top: 1px solid $color-border;
+	padding: 60px 0 40px;
+	background-color: $color-bg-main;
+
+	&__container {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		gap: 40px;
+
+		@include tablet {
+			grid-template-columns: 1fr 1fr;
+		}
+		@include mobile {
+			grid-template-columns: 1fr;
+			gap: 30px;
+		}
+	}
+
+	&__tagline {
+		font-size: 12px;
+		color: $color-accent;
+		margin-bottom: 20px;
+		display: block;
+	}
+
+	&__desc {
+		font-size: 12px;
+		color: $color-text-muted;
+		margin-bottom: 30px;
+		max-width: 250px;
+	}
+
+	&__copy {
+		font-size: 11px;
+		color: $color-text-muted;
+		@include mobile{
+			display: none;
+		}
+		&--mobile{
+			display: none;
+			@include mobile{
+				display: block;
+			}
+		}
+	}
+
+	&__nav {
+		display: flex;
+		gap: 60px;
+
+		@include mobile {
+			flex-direction: column;
+			gap: 30px;
+		}
+	}
+
+	&__col {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+	}
+
+	&__col-title {
+		font-size: 11px;
+		font-weight: 700;
+		color: $color-accent;
+		text-transform: uppercase;
+		margin-bottom: 10px;
+	}
+
+	&__link {
+		font-size: 13px;
+		color: $color-text-dark;
+
+		&:hover {
+			color: $color-text-main;
+		}
+	}
+
+	&__news-desc {
+		font-size: 12px;
+		color: $color-text-muted;
+		margin-bottom: 20px;
+	}
+}
